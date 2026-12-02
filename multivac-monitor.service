@@ -1,0 +1,12 @@
+[Unit]
+Description=Multivac LAN power and hardware dashboard
+StartLimitIntervalSec=0
+
+[Service]
+# install-dashboard.sh fills in @DIR@ and @ARGS@.
+ExecStart=/usr/bin/python3 @DIR@/monitor.py @ARGS@
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

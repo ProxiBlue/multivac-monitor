@@ -1,0 +1,11 @@
+multivac-monitor
+Copyright (c) 2026 Lucas van Staden / Proxiblue
+https://github.com/ProxiBlue/multivac-monitor
+
+This product includes software developed by
+Lucas van Staden / Proxiblue (https://www.proxiblue.com.au).
+
+It talks to, but does not include, these separately licensed projects:
+- Network UPS Tools (https://networkupstools.org/), GPL-2.0-or-later
+- FBInk (https://github.com/NiLuJe/FBInk), GPL-3.0-or-later, installed on the Kindle separately
+- Pillow (https://python-pillow.org/), MIT-CMU

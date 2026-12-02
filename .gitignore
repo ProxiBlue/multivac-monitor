@@ -1,0 +1,13 @@
+__pycache__/
+# Local data: history, imported history, pre-logger outages, previews.
+history.csv
+history.tmp
+history-backfill.csv
+history-backfill.tmp
+backfill.jsonl
+preview.png
+*.history.csv
+power.json
+power.tmp
+# The Kindle's own server address.
+kindle/server.url

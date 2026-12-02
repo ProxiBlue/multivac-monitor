@@ -1,0 +1,19 @@
+[Unit]
+Description=Record UPS power transitions (multivac-monitor)
+Wants=nut-server.service
+After=nut-server.service
+
+[Service]
+# Optional overrides (defaults shown). On 120 V mains set DIP_VOLTS to about 108.
+#Environment=UPS_NAME=multivac-ups
+#Environment=DIP_VOLTS=216
+ExecStart=/usr/bin/python3 /usr/local/lib/multivac-ups/record.py
+User=nut
+StateDirectory=multivac-ups
+StateDirectoryMode=0755
+NoNewPrivileges=yes
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
